@@ -602,11 +602,11 @@ class JulesMCPServer {
       });
     }
 
-    // Log startup
-    void this.server.sendLoggingMessage({
-      level: 'info',
-      data: 'Jules MCP Server started successfully',
-    });
+    // Log startup - commented out for MCP protocol compatibility
+    // void this.server.sendLoggingMessage({
+    //   level: 'info',
+    //   data: 'Jules MCP Server started successfully',
+    // });
   }
 }
 

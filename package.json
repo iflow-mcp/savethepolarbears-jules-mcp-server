@@ -1,5 +1,5 @@
 {
-  "name": "@google/jules-mcp-server",
+  "name": "@iflow-mcp/savethepolarbears-jules-mcp-server",
   "version": "1.0.0",
   "description": "Model Context Protocol server for Google Jules API with scheduling capabilities",
   "type": "module",
@@ -13,7 +13,7 @@
   },
   "main": "dist/index.js",
   "bin": {
-    "jules-mcp": "dist/index.js"
+    "iflow-mcp_savethepolarbears-jules-mcp-server": "dist/index.js"
   },
   "scripts": {
     "build": "tsc",
